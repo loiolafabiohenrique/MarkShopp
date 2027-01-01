@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1100" viewBox="0 0 1200 1100" role="img" aria-label="Logotipo MarkShopp">
+<defs><linearGradient id="bag" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#071c58"/><stop offset="1" stop-color="#087bd4"/></linearGradient><linearGradient id="orange" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#f45108"/><stop offset="1" stop-color="#ffac09"/></linearGradient></defs>
+<g id="simbolo">
+<path id="sacola" d="M375 300 H435 V338 Q435 365 462 365 Q489 365 489 338 V300 H693 V338 Q693 365 720 365 Q747 365 747 338 V300 H800 Q823 300 830 331 L903 719 Q912 765 867 765 H311 Q265 765 277 718 L348 331 Q355 300 375 300Z" fill="url(#bag)"/>
+<path id="alca" d="M462 334 V286 C462 128 720 128 720 286 V334" fill="none" stroke="url(#bag)" stroke-width="45" stroke-linecap="round"/>
+<g id="carrinho" fill="none" stroke="#fff" stroke-width="23" stroke-linejoin="round" stroke-linecap="round"><path d="M423 427 H468 L505 580 Q511 600 537 600 H715 L771 465 H482"/><path d="M521 630 H716"/></g><g fill="#fff"><circle cx="541" cy="653" r="27"/><circle cx="696" cy="653" r="27"/></g>
+<path id="orbita" d="M810 362 C925 359 991 427 964 525 C919 683 670 783 315 782 C599 761 827 673 907 542 C950 471 927 407 810 362Z" fill="url(#orange)"/>
+</g>
+<g id="nome" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-style="italic" font-size="155" letter-spacing="-8"><text x="34" y="951" fill="#081e58">Mark</text><text x="502" y="951" fill="#f65a08">Shopp</text></g>
+<path id="sublinhado" d="M199 1041 Q515 939 879 1012 Q551 978 199 1041Z" fill="url(#orange)"/>
+</svg>
